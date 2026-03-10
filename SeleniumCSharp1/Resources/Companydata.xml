@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Company>
+	<Departments>
+
+		<Department id="D01">
+			<DepartmentName>Engineering</DepartmentName>
+
+			<Employees>
+				<Employee empId="E101">
+					<Name>Anisha</Name>
+					<Age>23</Age>
+					<Role>QA Engineer</Role>
+					<Salary currency="INR">45000</Salary>
+					<Skills>
+						<Skill>Selenium</Skill>
+						<Skill>C#</Skill>
+						<Skill>Automation</Skill>
+					</Skills>
+					<Address>
+						<City>Bangalore</City>
+						<State>Karnataka</State>
+					</Address>
+				</Employee>
+
+				<Employee empId="E102">
+					<Name>Avika</Name>
+					<Age>25</Age>
+					<Role>Developer</Role>
+					<Salary currency="INR">65000</Salary>
+					<Skills>
+						<Skill>Java</Skill>
+						<Skill>Spring</Skill>
+					</Skills>
+					<Address>
+						<City>Pune</City>
+						<State>Maharashtra</State>
+					</Address>
+				</Employee>
+
+			</Employees>
+		</Department>
+
+
+		<Department id="D02">
+			<DepartmentName>HR</DepartmentName>
+
+			<Employees>
+				<Employee empId="E201">
+					<Name>Rahul</Name>
+					<Age>30</Age>
+					<Role>HR Manager</Role>
+					<Salary currency="INR">55000</Salary>
+					<Skills>
+						<Skill>Recruitment</Skill>
+						<Skill>Communication</Skill>
+					</Skills>
+					<Address>
+						<City>Delhi</City>
+						<State>Delhi</State>
+					</Address>
+				</Employee>
+			</Employees>
+
+		</Department>
+
+	</Departments>
+</Company>
